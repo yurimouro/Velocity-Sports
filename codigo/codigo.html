@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Confirmar Código - Velocity Sports</title>
+
+    <!-- CONEXÃO COM CSS -->
+    <link rel="stylesheet" href="codigo.css">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CONEXÃO COM JAVASCRIPT -->
+    <script src="codigo.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <a href="../index.html" class="logo-header">
+
+            <img src="../img/image%202.png" alt="Logo Velocity Sports">
+
+            <span class="nome-marca">
+                VELOCITY<br>SPORTS
+            </span>
+
+        </a>
+
+        <a href="#" class="ajuda">
+            <span>ⓘ</span>
+            precisa de ajuda?
+        </a>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section class="confirmacao">
+
+            <h1>REDEFINIR SENHA:</h1>
+
+            <p class="aviso">
+                <span class="ponto">•</span>
+                Um código foi enviado para o<br>
+                email digitado
+            </p>
+
+            <form id="formCodigo">
+
+                <label for="codigo1">Digite o código</label>
+
+                <div class="campos-codigo">
+
+                    <input type="text" class="codigo" id="codigo1" maxlength="1" inputmode="numeric" required>
+
+                    <input type="text" class="codigo" id="codigo2" maxlength="1" inputmode="numeric" required>
+
+                    <input type="text" class="codigo" id="codigo3" maxlength="1" inputmode="numeric" required>
+
+                    <input type="text" class="codigo" id="codigo4" maxlength="1" inputmode="numeric" required>
+
+                    <input type="text" class="codigo" id="codigo5" maxlength="1" inputmode="numeric" required>
+
+                </div>
+
+                <button type="submit" class="botao-confirmar">
+                    CONFIRMAR <span>→</span>
+                </button>
+
+                <p id="mensagem" aria-live="polite"></p>
+
+                <a href="../recuperar/recuperar.html" class="voltar">
+                    Voltar
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer></footer>
+
+</body>
+</html>

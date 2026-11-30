@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velocity Sports - Compra Finalizada</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="finalizado.css" />
+  <script src="finalizado.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <a href="../home/home.html" class="logo" aria-label="Velocity Sports Home">
+      <svg viewBox="0 0 110 46" class="vs-logo">
+        <defs>
+          <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#60a5fa" />
+            <stop offset="100%" stop-color="#1d4ed8" />
+          </linearGradient>
+        </defs>
+        <polygon points="8,11 28,11 26,15 6,15" fill="#93c5fd" />
+        <polygon points="4,19 25,19 23,23 2,23" fill="#3b82f6" />
+        <polygon points="10,27 23,27 21,31 8,31" fill="#1d4ed8" />
+        <polygon points="24,8 37,8 44,29 58,8 70,8 49,39 36,39" fill="url(#blueGrad)" />
+        <path d="M98,10 L74,10 C68,10 64,14 63,19 C62,24 65,27 71,27 L86,27 C88,27 89,28 88,30 C88,32 86,33 84,33 L62,33 L60,39 L86,39 C93,39 98,35 99,29 C100,24 97,21 91,21 L76,21 C74,21 73,20 74,18 C74,16 76,16 78,16 L96,16 Z" fill="#0f172a" />
+      </svg>
+    </a>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="" aria-label="Buscar produtos" />
+      <button type="button" id="searchBtn" aria-label="Pesquisar">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111827" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="nav-icons">
+      <a href="../perfil/perfil.html" class="icon-btn" title="Meu Perfil" aria-label="Perfil">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"></path>
+        </svg>
+      </a>
+      <button type="button" class="icon-btn" title="Favoritos" aria-label="Favoritos">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+        </svg>
+      </button>
+      <a href="../carrinho/carrinho.html" class="icon-btn" title="Carrinho" aria-label="Carrinho">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+          <circle cx="9.5" cy="19.5" r="1.4" fill="#111827"></circle>
+          <circle cx="17.5" cy="19.5" r="1.4" fill="#111827"></circle>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Barra de Etapas -->
+    <div class="stepper" role="navigation" aria-label="Etapas da compra">
+      <a href="../carrinho/carrinho.html" class="step step-prev">
+        <span class="step-badge">1</span>
+        <span>Carrinho</span>
+      </a>
+      <a href="../identificacao/identificacao.html" class="step step-mid">
+        <span class="step-badge">2</span>
+        <span>Identificação</span>
+      </a>
+      <div class="step active">
+        <span class="step-badge">3</span>
+        <span>Pagamento</span>
+      </div>
+    </div>
+
+    <!-- Conteúdo Central de Confirmação -->
+    <section class="success-box">
+      <div class="check-circle" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="76" height="76" fill="none" stroke="#111827" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="16 33 27 44 48 21"></polyline>
+        </svg>
+      </div>
+
+      <h1 class="success-title">Compra finalizada com sucesso!</h1>
+
+      <p class="success-subtitle">
+        aguarde maiores informações em<br />
+        seu email de cadastro
+      </p>
+
+      <a href="../home/home.html" class="back-home-btn" id="btnBackHome">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>voltar para página incial</span>
+      </a>
+    </section>
+  </main>
+</body>
+</html>

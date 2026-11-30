@@ -1,0 +1,279 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FFFFFF;
+}
+
+/* CABEÇALHO */
+header {
+    width: 100%;
+    height: 120px;
+    background-color: #FFFFFF;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 25px;
+}
+
+/* LOGO */
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-header img {
+    width: 85px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.nome-marca {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 0.85;
+    color: #000000;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* AJUDA */
+.ajuda {
+    color: #999999;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: underline;
+}
+
+.ajuda span {
+    color: #111111;
+    font-size: 18px;
+    margin-right: 4px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 100%;
+    min-height: 580px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 25px 20px 60px;
+
+    background: linear-gradient(
+        110deg,
+        #F2F2F4,
+        #FFFFFF,
+        #F2F2F4
+    );
+}
+
+/* ÁREA DE CONFIRMAÇÃO */
+.confirmacao {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* TÍTULO */
+.confirmacao h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+/* AVISO */
+.aviso {
+    width: 390px;
+    max-width: 100%;
+    margin: 0 auto 55px;
+
+    font-size: 21px;
+    color: #111111;
+    line-height: 1.25;
+}
+
+.ponto {
+    color: #000000;
+    font-size: 22px;
+    margin-right: 8px;
+}
+
+/* FORMULÁRIO */
+#formCodigo {
+    display: flex;
+    flex-direction: column;
+}
+
+/* TEXTO DIGITE O CÓDIGO */
+#formCodigo label {
+    width: 350px;
+    max-width: 100%;
+    margin: 0 auto 32px;
+
+    font-size: 15px;
+    font-weight: 500;
+    color: #111111;
+}
+
+/* CAMPOS DO CÓDIGO */
+.campos-codigo {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.codigo {
+    width: 50px;
+    height: 50px;
+
+    border: 1px solid #AAAAAA;
+    border-radius: 7px;
+
+    background-color: transparent;
+
+    text-align: center;
+    font-size: 22px;
+    font-weight: 600;
+    color: #111111;
+
+    outline: none;
+}
+
+.codigo:focus {
+    border: 2px solid #168BD2;
+}
+
+/* BOTÃO CONFIRMAR */
+.botao-confirmar {
+    width: 185px;
+    height: 40px;
+
+    margin: 100px auto 0;
+
+    background-color: #BDE4F1;
+    border: none;
+    border-radius: 7px;
+
+    color: #333333;
+
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 23px;
+    font-weight: 400;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-confirmar:hover {
+    background-color: #A8D9EA;
+}
+
+.botao-confirmar span {
+    margin-left: 10px;
+    font-size: 25px;
+    color: #111111;
+}
+
+/* MENSAGEM */
+#mensagem {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* LINK VOLTAR */
+.voltar {
+    color: #168BD2;
+    font-size: 13px;
+    text-decoration: none;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.voltar:hover {
+    text-decoration: underline;
+}
+
+/* RODAPÉ */
+footer {
+    width: 100%;
+    height: 60px;
+    background-color: #FFFFFF;
+}
+
+/* RESPONSIVIDADE */
+@media screen and (max-width: 600px) {
+
+    header {
+        height: 95px;
+        padding: 0 15px;
+    }
+
+    .logo-header {
+        gap: 5px;
+    }
+
+    .logo-header img {
+        width: 60px;
+        height: 50px;
+    }
+
+    .nome-marca {
+        font-size: 20px;
+    }
+
+    .ajuda {
+        font-size: 12px;
+    }
+
+    main {
+        min-height: 580px;
+        padding: 35px 15px 50px;
+    }
+
+    .confirmacao h1 {
+        font-size: 27px;
+        margin-bottom: 40px;
+    }
+
+    .aviso {
+        width: 310px;
+        font-size: 17px;
+        margin-bottom: 50px;
+    }
+
+    #formCodigo label {
+        width: 310px;
+    }
+
+    .campos-codigo {
+        gap: 10px;
+    }
+
+    .codigo {
+        width: 45px;
+        height: 48px;
+    }
+
+    .botao-confirmar {
+        margin-top: 85px;
+    }
+}
