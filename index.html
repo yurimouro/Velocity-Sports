@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Velocity Sports</title>
+
+    <!-- CONEXÃO COM O CSS -->
+    <link rel="stylesheet" href="./login/login.css">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CONEXÃO COM O JAVASCRIPT -->
+    <script src="./login/login.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <div class="marca">
+
+            <img src="./img/image%202.png" alt="Logo Velocity Sports">
+
+            <div class="nome-marca">
+                VELOCITY
+                <span>SPORTS</span>
+            </div>
+
+        </div>
+
+        <a href="#" class="ajuda">
+            <span>ⓘ</span> precisa de ajuda?
+        </a>
+
+    </header>
+
+
+    <!-- ÁREA PRINCIPAL -->
+    <main>
+
+        <!-- LADO ESQUERDO -->
+        <section class="apresentacao">
+
+            <img
+                src="./img/image%202.png"
+                alt="Logo Velocity Sports"
+                class="logo-principal"
+            >
+
+            <h1>
+                Sua melhor plataforma de<br>
+                compras online
+            </h1>
+
+        </section>
+
+
+        <!-- LADO DIREITO -->
+        <section class="login-container">
+
+            <div class="login-card">
+
+                <h2>ENTRAR</h2>
+
+
+                <form id="formLogin" action="./home/home.html">
+
+                    <!-- USUÁRIO -->
+                    <div class="campo">
+
+                        <label for="usuario">
+                            <span class="icone">♙</span>
+                            USUÁRIO
+                        </label>
+
+                        <input
+                            type="text"
+                            id="usuario"
+                            placeholder="Digite seu email/número de telefone/ nome de usuário"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- SENHA -->
+                    <div class="campo">
+
+                        <label for="senha">
+                            <span class="icone">♙</span>
+                            SENHA
+                        </label>
+
+                        <input
+                            type="password"
+                            id="senha"
+                            placeholder="Digite sua senha"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- ESQUECEU A SENHA -->
+                    <div class="esqueceu-senha">
+
+                        <a href="./recuperar/recuperar.html" id="recuperarSenha">
+                            esqueceu sua senha?
+                        </a>
+
+                    </div>
+
+
+                    <!-- BOTÃO ENTRAR -->
+                    <button type="submit" class="botao-entrar" onclick="window.location.href='./home/home.html'">
+
+                        ENTRAR
+
+                    </button>
+
+
+                    <!-- MENSAGEM -->
+                    <p id="mensagem" class="mensagem" aria-live="polite"></p>
+
+
+                    <!-- CADASTRO -->
+                    <div class="cadastro-link">
+
+                        Não possui uma conta?
+
+                        <a href="./cadastro/cadastro.html">
+                            cadastre-se
+                        </a>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer></footer>
+
+</body>
+</html>
