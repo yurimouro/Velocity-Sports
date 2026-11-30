@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Recuperar Senha - Velocity Sports</title>
+
+    <!-- CONEXÃO COM CSS -->
+    <link rel="stylesheet" href="recuperar.css">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CONEXÃO COM JAVASCRIPT -->
+    <script src="recuperar.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <a href="../index.html" class="logo-header">
+            <img src="../img/image%202.png" alt="Velocity Sports">
+        </a>
+
+        <a href="#" class="ajuda">
+            <span>ⓘ</span>
+            precisa de ajuda?
+        </a>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- LADO ESQUERDO -->
+        <section class="apresentacao">
+
+            <img src="../img/image%202.png" alt="Logo VS" class="logo-principal">
+
+            <h1>Sua melhor plataforma de<br>compras online</h1>
+
+            <p>
+                Ofertas exclusivas em calçados, vestuário e<br>
+                artigos esportivos oficiais
+            </p>
+
+        </section>
+
+        <!-- LADO DIREITO -->
+        <section class="recuperar-card">
+
+            <h2>REDEFINIR</h2>
+
+            <p class="descricao">
+                Informe o e-mail para o qual deseja<br>
+                redefinir sua senha
+            </p>
+
+            <form id="form-recuperar" action="../codigo/codigo.html">
+
+                <div class="campo">
+
+                    <label for="email">
+                        <span class="email-icon">✉</span>
+                        E-MAIL
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="digite seu email"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit">
+                    CONTINUAR <span>→</span>
+                </button>
+
+                <p id="mensagem" aria-live="polite"></p>
+
+                <a href="../index.html" class="voltar">
+                    Voltar ao login
+                </a>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer></footer>
+
+</body>
+</html>

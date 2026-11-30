@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Camisa Brasil 22/23 - Velocity Sports</title>
+
+    <link rel="stylesheet" href="produto.css">
+    <script src="produto.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="topo">
+
+        <a href="../home/home.html" class="logo">
+            <img src="../img/image%202.png" alt="Velocity Sports">
+        </a>
+
+        <div class="pesquisa">
+            <input type="text" id="pesquisa" aria-label="Pesquisar produtos">
+            <button id="btnPesquisa" aria-label="Pesquisar">⌕</button>
+        </div>
+
+        <nav class="icones">
+            <a href="../perfil/perfil.html" aria-label="Perfil">♙</a>
+            <a href="#" aria-label="Favoritos">♡</a>
+            <a href="../carrinho/carrinho.html" aria-label="Carrinho">🛒</a>
+        </nav>
+
+    </header>
+
+    <!-- CONTEÚDO DO PRODUTO -->
+    <main class="container-produto">
+
+        <!-- COLUNA ESQUERDA: GALERIA + DESCRIÇÃO + AVALIAÇÕES -->
+        <section class="coluna-esquerda">
+
+            <div class="galeria">
+
+                <!-- MINIATURAS LATERAIS -->
+                <div class="miniaturas">
+                    <button type="button" class="miniatura ativa" data-index="0" aria-label="Imagem 1">
+                        <img src="../img/foto%20brasil.jpg%202.png" alt="Camisa Brasil Principal">
+                    </button>
+
+                    <button type="button" class="miniatura" data-index="1" aria-label="Imagem 2">
+                        <img src="../img/brasil%204.jpg%202.png" alt="Camisa Brasil Frente">
+                    </button>
+
+                    <button type="button" class="miniatura" data-index="2" aria-label="Imagem 3">
+                        <img src="../img/IMG_1536.JPG%202.png" alt="Camisa Brasil Manga">
+                    </button>
+
+                    <button type="button" class="miniatura" data-index="3" aria-label="Imagem 4">
+                        <img src="../img/IMG_1538.JPG%201.png" alt="Camisa Brasil Gola">
+                    </button>
+                </div>
+
+                <!-- IMAGEM PRINCIPAL -->
+                <div class="imagem-principal">
+                    <img id="fotoPrincipal" src="../img/foto%20brasil.jpg%202.png" alt="Camisa Brasil 22/23">
+                </div>
+
+            </div>
+
+            <!-- CAIXA DE DESCRIÇÃO -->
+            <div class="caixa-descricao">
+                <h3>Descrição</h3>
+                <p>
+                    Vista as cores da Seleção Brasileira com a Camisa Brasil 22/23. Produzida em tecido leve e respirável, oferece conforto térmico e ótimo caimento para acompanhar os jogos, treinar ou usar no dia a dia.
+                </p>
+            </div>
+
+            <!-- ACORDEÃO DE AVALIAÇÕES -->
+            <div class="avaliacoes-box">
+                <button type="button" class="avaliacoes-header" id="btnAvaliacoes">
+                    <span>Avaliações (0)</span>
+                    <span class="seta" id="setaAvaliacoes">⌄</span>
+                </button>
+                <div class="avaliacoes-conteudo" id="conteudoAvaliacoes">
+                    <p>Este produto ainda não possui comentários escritos.</p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- COLUNA DIREITA: DETALHES E COMPRA -->
+        <section class="coluna-direita">
+
+            <h1>CAMISA BRASIL 22/23</h1>
+
+            <div class="estrelas-linha">
+                <span class="estrelas">★★★★★</span>
+                <span class="nota">4.5 (1.670 avaliações)</span>
+            </div>
+
+            <div class="preco-box">
+                <strong class="preco">R$ 299,99</strong>
+                <p class="parcelamento">Até 2 x R$ 150,00 sem juros</p>
+            </div>
+
+            <hr class="divisor">
+
+            <!-- TAMANHOS -->
+            <div class="tamanhos-box">
+                <label>Tamanhos:</label>
+                <div class="lista-tamanhos">
+                    <button type="button" class="btn-tamanho" data-tamanho="P">P</button>
+                    <button type="button" class="btn-tamanho ativo" data-tamanho="M">M</button>
+                    <button type="button" class="btn-tamanho" data-tamanho="G">G</button>
+                    <button type="button" class="btn-tamanho" data-tamanho="GG">GG</button>
+                </div>
+            </div>
+
+            <!-- BOTÕES DE AÇÃO -->
+            <div class="acoes-compra">
+                <button type="button" class="btn-carrinho" id="btnAdicionarCarrinho">
+                    <span>🛒</span> Adicionar ao carrinho
+                </button>
+
+                <button type="button" class="btn-favorito" id="btnSalvarFavorito">
+                    <span id="iconeFav">♡</span> Salvar como favoritos
+                </button>
+            </div>
+
+            <p id="feedbackProduto" class="feedback" aria-live="polite"></p>
+
+            <!-- CALCULAR FRETE -->
+            <div class="frete-box">
+                <label for="inputCep">Calcular Frete</label>
+                <form id="formFrete" class="frete-form">
+                    <input type="text" id="inputCep" placeholder="00000-000" maxlength="9">
+                    <button type="submit">Calcular</button>
+                </form>
+                <p id="resultadoFrete" class="resultado-frete"></p>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
