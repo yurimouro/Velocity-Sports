@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velocity Sports - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+  <script src="home.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <a href="home.html" class="logo" aria-label="Velocity Sports Home">
+      <svg viewBox="0 0 110 46" class="vs-logo">
+        <defs>
+          <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#60a5fa" />
+            <stop offset="100%" stop-color="#1d4ed8" />
+          </linearGradient>
+        </defs>
+        <polygon points="8,11 28,11 26,15 6,15" fill="#93c5fd" />
+        <polygon points="4,19 25,19 23,23 2,23" fill="#3b82f6" />
+        <polygon points="10,27 23,27 21,31 8,31" fill="#1d4ed8" />
+        <polygon points="24,8 37,8 44,29 58,8 70,8 49,39 36,39" fill="url(#blueGrad)" />
+        <path d="M98,10 L74,10 C68,10 64,14 63,19 C62,24 65,27 71,27 L86,27 C88,27 89,28 88,30 C88,32 86,33 84,33 L62,33 L60,39 L86,39 C93,39 98,35 99,29 C100,24 97,21 91,21 L76,21 C74,21 73,20 74,18 C74,16 76,16 78,16 L96,16 Z" fill="#0f172a" />
+      </svg>
+    </a>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="" aria-label="Buscar produtos">
+      <button type="button" id="searchBtn" aria-label="Pesquisar">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111827" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="nav-icons">
+      <a href="../perfil/perfil.html" class="icon-btn" title="Meu Perfil" aria-label="Perfil">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"></path>
+        </svg>
+      </a>
+      <button type="button" class="icon-btn" id="navFavBtn" title="Favoritos" aria-label="Favoritos">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+        </svg>
+      </button>
+      <a href="../carrinho/carrinho.html" class="icon-btn" title="Carrinho" aria-label="Carrinho">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+          <circle cx="9.5" cy="19.5" r="1.4" fill="#111827"></circle>
+          <circle cx="17.5" cy="19.5" r="1.4" fill="#111827"></circle>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">Velocity Sports - Artigos Esportivos</h1>
+
+    <!-- Banner Principal -->
+    <div class="hero-banner">
+      <img src="../img/Rectangle%20153%20(1).png" alt="Banner Velocity Sports Lakers 23">
+    </div>
+
+    <!-- Categorias -->
+    <section class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">Categorias</h2>
+      </div>
+
+      <div class="categories-row">
+        <button type="button" class="category-card" data-category="Feminino">
+          <span class="cat-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="5"></circle>
+              <line x1="12" y1="13" x2="12" y2="21"></line>
+              <line x1="9" y1="18" x2="15" y2="18"></line>
+            </svg>
+          </span>
+          <span>Feminino</span>
+        </button>
+
+        <button type="button" class="category-card" data-category="Masculino">
+          <span class="cat-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="10" cy="14" r="5"></circle>
+              <line x1="14" y1="10" x2="20" y2="4"></line>
+              <polyline points="15 4 20 4 20 9"></polyline>
+            </svg>
+          </span>
+          <span>Masculino</span>
+        </button>
+
+        <button type="button" class="category-card" data-category="Infantil">
+          <span class="cat-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="13" r="7"></circle>
+              <path d="M12 6c0-1.5 1.2-2.5 2.5-2.5"></path>
+              <circle cx="9.5" cy="12" r="0.8" fill="#1e40af"></circle>
+              <circle cx="14.5" cy="12" r="0.8" fill="#1e40af"></circle>
+              <path d="M9.5 15.5c1 1 4 1 5 0"></path>
+            </svg>
+          </span>
+          <span>Infantil</span>
+        </button>
+
+        <button type="button" class="category-card" data-category="Plus Size">
+          <span class="cat-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 4l-5 4 3 3 2-1.5V20h8V9.5L18 11l3-3-5-4h-2a2 2 0 0 1-4 0H8z"></path>
+            </svg>
+          </span>
+          <span>Plus Size</span>
+        </button>
+
+        <button type="button" class="category-card" data-category="Calçados">
+          <span class="cat-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 16h18v3H3z"></path>
+              <path d="M4 16l2-6 4 2 4-4 5 5 2 3"></path>
+            </svg>
+          </span>
+          <span>Calçados</span>
+        </button>
+
+        <button type="button" class="category-card" data-category="Camisetas">
+          <span class="cat-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="#1e40af" stroke="#1e40af" stroke-width="1.5" stroke-linejoin="round">
+              <path d="M8 4L3 8l2.5 2.5L8 9v11h8V9l2.5 1.5L21 8l-5-4h-2a2 2 0 0 1-4 0H8z"></path>
+            </svg>
+          </span>
+          <span>Camisetas</span>
+        </button>
+
+        <button type="button" class="category-card" data-category="Suplementos">
+          <span class="cat-icon">
+            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#1e40af" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="8" y="3" width="8" height="3" rx="1"></rect>
+              <rect x="6" y="6" width="12" height="15" rx="2"></rect>
+              <circle cx="12" cy="13.5" r="2.5"></circle>
+            </svg>
+          </span>
+          <span>Suplementos</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Seção 1: Super Promoções -->
+    <section class="section-block" data-section="super">
+      <div class="section-header">
+        <h2 class="section-title">Super Promoções</h2>
+      </div>
+
+      <div class="products-grid">
+        <!-- Produto 1: Camisa Brasil -->
+        <article class="product-card"
+          data-name="Camisa Brasil I 22/23"
+          data-price="299.99"
+          data-image="../img/brasil%203.jpg%202.png"
+          data-category="Camisetas Masculino"
+          data-url="../produto/produto.html">
+          <div class="product-img-box">
+            <span class="discount-badge">-31%</span>
+            <button type="button" class="fav-btn" aria-label="Favoritar Camisa Brasil I 22/23">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/brasil%203.jpg%202.png" alt="Camisa Brasil I 22/23">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Camisa Brasil I 22/23</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 399,99</span>
+                <strong class="current-price">R$ 299,99</strong>
+                <span class="installments">ou 2x de R$ 150,00 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 2: Chinelo Adilette Shower -->
+        <article class="product-card"
+          data-name="Chinelo Adilette Shower"
+          data-price="109.90"
+          data-image="../img/chinelo1.jpg%201.png"
+          data-category="Calçados Masculino Feminino"
+          data-url="../chinelo/chinelo.html">
+          <div class="product-img-box">
+            <span class="discount-badge">-20%</span>
+            <button type="button" class="fav-btn" aria-label="Favoritar Chinelo Adilette Shower">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/chinelo1.jpg%201.png" alt="Chinelo Adilette Shower">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Chinelo Adilette Shower</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 139,90</span>
+                <strong class="current-price">R$ 109,99</strong>
+                <span class="installments">ou 3x de R$ 36,66 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 3: Chuteira Nike Phantom Azul -->
+        <article class="product-card"
+          data-name="Chuteira Nike Phantom Azul"
+          data-price="449.99"
+          data-image="../img/chuteira1%202.png"
+          data-category="Calçados Masculino"
+          data-url="../chuteira/chuteira.html">
+          <div class="product-img-box">
+            <span class="discount-badge">-30%</span>
+            <button type="button" class="fav-btn" aria-label="Favoritar Chuteira Nike Phantom Azul">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/chuteira1%202.png" alt="Chuteira Nike Phantom Azul">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Chuteira Nike Phantom Azul</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 599,99</span>
+                <strong class="current-price">R$ 449,99</strong>
+                <span class="installments">ou 3x de R$ 150,00 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção 2: Promoções 24 Horas -->
+    <section class="section-block" data-section="24h">
+      <div class="section-header">
+        <h2 class="section-title">Promoções 24 Horas</h2>
+      </div>
+
+      <div class="products-grid">
+        <!-- Produto 4: Tênis Nike Air Max Excee Masculino -->
+        <article class="product-card"
+          data-name="Tênis Nike Air Max Excee Masculino"
+          data-price="499.90"
+          data-image="../img/Gemini_Generated_Image_eow96ceow96ceow9%201.png"
+          data-category="Calçados Masculino"
+          data-url="../produto/produto.html">
+          <div class="product-img-box">
+            <button type="button" class="fav-btn" aria-label="Favoritar Tênis Nike Air Max Excee Masculino">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/Gemini_Generated_Image_eow96ceow96ceow9%201.png" alt="Tênis Nike Air Max Excee Masculino">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Tênis Nike Air Max Excee Masculino</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 649,90</span>
+                <strong class="current-price">R$ 499,90</strong>
+                <span class="installments">ou 2x de R$ 249,95 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 5: Camisa Treino Palmeiras 22/23 -->
+        <article class="product-card"
+          data-name="Camisa Treino Palmeiras 22/23"
+          data-price="159.90"
+          data-image="../img/palmeiras.jpg%201.png"
+          data-category="Camisetas Masculino"
+          data-url="../produto/produto.html">
+          <div class="product-img-box">
+            <button type="button" class="fav-btn" aria-label="Favoritar Camisa Treino Palmeiras 22/23">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/palmeiras.jpg%201.png" alt="Camisa Treino Palmeiras 22/23">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Camisa Treino Palmeiras 22/23</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 249,90</span>
+                <strong class="current-price">R$ 159,90</strong>
+                <span class="installments">ou 3x de R$ 53,30 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 6: Camisa Lakers James 23 -->
+        <article class="product-card"
+          data-name="Camisa Lakers James 23"
+          data-price="332.49"
+          data-image="../img/camisa%20lakers.jpg%201.png"
+          data-category="Camisetas Masculino Plus Size"
+          data-url="../produto/produto.html">
+          <div class="product-img-box">
+            <button type="button" class="fav-btn" aria-label="Favoritar Camisa Lakers James 23">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/camisa%20lakers.jpg%201.png" alt="Camisa Lakers James 23">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Camisa Lakers James 23</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 349,99</span>
+                <strong class="current-price">R$ 332,49</strong>
+                <span class="installments">ou 2x de R$ 166,24 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção 3: Mais Vendidos -->
+    <section class="section-block" data-section="bestsellers">
+      <div class="section-header">
+        <h2 class="section-title">Mais Vendidos</h2>
+      </div>
+
+      <div class="products-grid">
+        <!-- Produto 7: Camisa Oversize Endgame 88 - Preta -->
+        <article class="product-card"
+          data-name="Camisa Oversize Endgame 88 - Preta"
+          data-price="99.90"
+          data-image="../img/endgame%202.png"
+          data-category="Camisetas Masculino Plus Size"
+          data-url="../produto/produto.html">
+          <div class="product-img-box">
+            <button type="button" class="fav-btn" aria-label="Favoritar Camisa Oversize Endgame 88 - Preta">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/endgame%202.png" alt="Camisa Oversize Endgame 88 - Preta">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Camisa Oversize Endgame 88 - Preta</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 149,90</span>
+                <strong class="current-price">R$ 99,90</strong>
+                <span class="installments">ou 2x de R$ 49,95 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 8: Camisa Treino Chelsea Feminino -->
+        <article class="product-card"
+          data-name="Camisa Treino Chelsea Feminino"
+          data-price="189.90"
+          data-image="../img/chelsea%201.png"
+          data-category="Camisetas Feminino"
+          data-url="../produto/produto.html">
+          <div class="product-img-box">
+            <button type="button" class="fav-btn" aria-label="Favoritar Camisa Treino Chelsea Feminino">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/chelsea%201.png" alt="Camisa Treino Chelsea Feminino">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Camisa Treino Chelsea Feminino</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 249,90</span>
+                <strong class="current-price">R$ 189,90</strong>
+                <span class="installments">ou 3x de R$ 63,30 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Produto 9: Camisa Corinthians Retrô Pepsi 2005 -->
+        <article class="product-card"
+          data-name="Camisa Corinthians Retrô Pepsi 2005"
+          data-price="199.90"
+          data-image="../img/corinthians%201.png"
+          data-category="Camisetas Masculino Infantil"
+          data-url="../produto/produto.html">
+          <div class="product-img-box">
+            <button type="button" class="fav-btn" aria-label="Favoritar Camisa Corinthians Retrô Pepsi 2005">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#111827" stroke-width="1.8">
+                <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+              </svg>
+            </button>
+            <img src="../img/corinthians%201.png" alt="Camisa Corinthians Retrô Pepsi 2005">
+          </div>
+
+          <div class="product-info">
+            <h3 class="product-name">Camisa Corinthians Retrô Pepsi 2005</h3>
+            <div class="price-cart-row">
+              <div class="price-stack">
+                <span class="old-price">R$ 249,90</span>
+                <strong class="current-price">R$ 199,90</strong>
+                <span class="installments">ou 3x de R$ 66,63 sem juros</span>
+              </div>
+              <button type="button" class="add-cart-btn" title="Adicionar ao carrinho" aria-label="Adicionar ao carrinho">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+                  <circle cx="9.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                  <circle cx="17.5" cy="19.5" r="1.3" fill="#ffffff"></circle>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <p id="emptyFilterMsg" class="empty-filter-msg" hidden>Nenhum produto encontrado para este filtro.</p>
+  </main>
+
+  <!-- Toast de feedback ao adicionar ao carrinho -->
+  <div id="cartToast" class="cart-toast" hidden>Produto adicionado ao carrinho!</div>
+</body>
+</html>
