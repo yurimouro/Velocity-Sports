@@ -1,0 +1,485 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background: #ffffff;
+    color: #111111;
+}
+
+
+/* CABEÇALHO (PADRÃO VELOCITY SPORTS) */
+
+.topo {
+    width: 100%;
+    height: 55px;
+    background: #f0f3fc;
+    border-bottom: 2px solid #2585ff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 3%;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+.pesquisa {
+    width: 45%;
+    max-width: 480px;
+    height: 28px;
+    background: #ffffff;
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 30px;
+    padding: 0 10px;
+}
+
+.pesquisa input {
+    width: 100%;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 12px;
+}
+
+.pesquisa button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    color: #111;
+}
+
+.icones {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.icones a {
+    color: #111111;
+    text-decoration: none;
+    font-size: 21px;
+    display: flex;
+    align-items: center;
+}
+
+
+/* BOTÃO VOLTAR */
+
+.barra-voltar {
+    width: 92%;
+    max-width: 1120px;
+    margin: 14px auto 0;
+}
+
+.btn-voltar {
+    display: inline-block;
+    text-decoration: none;
+    color: #000000;
+    font-size: 24px;
+    line-height: 1;
+    transition: transform 0.2s ease;
+}
+
+.btn-voltar:hover {
+    transform: translateX(-3px);
+}
+
+
+/* LAYOUT PRINCIPAL DO PRODUTO */
+
+.container-produto {
+    width: 92%;
+    max-width: 1120px;
+    margin: 14px auto 60px;
+
+    display: grid;
+    grid-template-columns: 1.05fr 1fr;
+    gap: 50px;
+    align-items: start;
+}
+
+
+/* COLUNA ESQUERDA - GALERIA */
+
+.galeria {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+}
+
+.miniaturas {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding-top: 10px;
+}
+
+.miniatura {
+    width: 78px;
+    height: 82px;
+    border-radius: 14px;
+    border: 2px solid transparent;
+    background: #f2f2f2;
+    overflow: hidden;
+    padding: 0;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.miniatura img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.miniatura:hover {
+    transform: scale(1.03);
+}
+
+.miniatura.ativa {
+    border-color: #0875ff;
+}
+
+.imagem-principal {
+    flex: 1;
+    aspect-ratio: 3 / 4;
+    max-height: 450px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.imagem-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: opacity 0.25s ease;
+}
+
+
+/* DESCRIÇÃO E AVALIAÇÕES */
+
+.caixa-descricao {
+    margin-top: 40px;
+    border: 1px solid #4a90e2;
+    padding: 16px 20px;
+    background: #ffffff;
+}
+
+.caixa-descricao h3 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+.caixa-descricao p {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #222222;
+}
+
+.avaliacoes-box {
+    margin-top: 32px;
+    max-width: 440px;
+    border: 1px solid #888888;
+}
+
+.avaliacoes-header {
+    width: 100%;
+    background: #ffffff;
+    border: none;
+    padding: 14px 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #111111;
+    cursor: pointer;
+}
+
+.avaliacoes-conteudo {
+    display: none;
+    padding: 0 18px 14px;
+    font-size: 13px;
+    color: #555555;
+}
+
+.avaliacoes-conteudo.aberto {
+    display: block;
+}
+
+
+/* COLUNA DIREITA - INFORMAÇÕES */
+
+.coluna-direita h1 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    margin-bottom: 8px;
+}
+
+.estrelas-linha {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.estrelas {
+    color: #1a73e8;
+    font-size: 22px;
+    letter-spacing: 2px;
+}
+
+.nota {
+    font-size: 15px;
+    color: #222222;
+}
+
+.preco {
+    display: block;
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 6px;
+}
+
+.parcelamento {
+    font-size: 16px;
+    color: #222222;
+}
+
+.divisor {
+    border: none;
+    border-top: 1px solid #dcdcdc;
+    margin: 22px 0;
+}
+
+
+/* TAMANHOS (GRADE 4x2 PARA NUMERAÇÃO 37 A 44) */
+
+.tamanhos-box label {
+    display: block;
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 14px;
+}
+
+.lista-tamanhos {
+    display: grid;
+    grid-template-columns: repeat(4, 78px);
+    gap: 14px 20px;
+}
+
+.btn-tamanho {
+    width: 78px;
+    height: 36px;
+    border-radius: 12px;
+    border: none;
+    background: #d9d9d9;
+    font-size: 14px;
+    font-weight: 500;
+    color: #111111;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-tamanho:hover {
+    background: #c7d8f8;
+}
+
+.btn-tamanho.ativo {
+    background: #0062e6;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+
+/* BOTÕES DE COMPRA */
+
+.acoes-compra {
+    margin-top: 38px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 340px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.btn-carrinho {
+    width: 100%;
+    height: 54px;
+    border: none;
+    border-radius: 30px;
+    background: #0062e6;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-carrinho:hover {
+    background: #004bb5;
+}
+
+.btn-favorito {
+    width: 100%;
+    height: 54px;
+    border: none;
+    border-radius: 30px;
+    background: #ebebeb;
+    color: #111111;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.btn-favorito:hover {
+    background: #dcdcdc;
+}
+
+.btn-favorito.salvo {
+    color: #0062e6;
+    background: #e6f0ff;
+}
+
+.feedback {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 600;
+    color: #0062e6;
+    margin-top: 10px;
+    min-height: 18px;
+}
+
+
+/* CALCULAR FRETE */
+
+.frete-box {
+    margin-top: 24px;
+    max-width: 340px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.frete-box label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.frete-form {
+    display: flex;
+    height: 36px;
+}
+
+.frete-form input {
+    flex: 1;
+    border: none;
+    background: #e6e6e6;
+    padding: 0 12px;
+    font-size: 12px;
+    outline: none;
+}
+
+.frete-form button {
+    width: 105px;
+    border: none;
+    background: #0a0a0a;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.frete-form button:hover {
+    background: #2b2b2b;
+}
+
+.resultado-frete {
+    font-size: 12px;
+    margin-top: 8px;
+    color: #222222;
+    font-weight: 500;
+}
+
+
+/* RESPONSIVO (CELULAR E TABLET) */
+
+@media (max-width: 820px) {
+    .container-produto {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        margin-top: 20px;
+    }
+
+    .galeria {
+        flex-direction: column-reverse;
+    }
+
+    .miniaturas {
+        flex-direction: row;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .miniatura {
+        width: 68px;
+        height: 72px;
+    }
+
+    .imagem-principal {
+        width: 100%;
+        max-height: 420px;
+    }
+
+    .lista-tamanhos {
+        grid-template-columns: repeat(4, minmax(60px, 1fr));
+        gap: 10px;
+    }
+
+    .btn-tamanho {
+        width: 100%;
+    }
+}

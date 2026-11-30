@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velocity Sports - Carrinho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="carrinho.css">
+  <script src="carrinho.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <a href="../home/home.html" class="logo" aria-label="Velocity Sports Home">
+      <svg viewBox="0 0 110 46" class="vs-logo">
+        <defs>
+          <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#60a5fa" />
+            <stop offset="100%" stop-color="#1d4ed8" />
+          </linearGradient>
+        </defs>
+        <polygon points="8,11 28,11 26,15 6,15" fill="#93c5fd" />
+        <polygon points="4,19 25,19 23,23 2,23" fill="#3b82f6" />
+        <polygon points="10,27 23,27 21,31 8,31" fill="#1d4ed8" />
+        <polygon points="24,8 37,8 44,29 58,8 70,8 49,39 36,39" fill="url(#blueGrad)" />
+        <path d="M98,10 L74,10 C68,10 64,14 63,19 C62,24 65,27 71,27 L86,27 C88,27 89,28 88,30 C88,32 86,33 84,33 L62,33 L60,39 L86,39 C93,39 98,35 99,29 C100,24 97,21 91,21 L76,21 C74,21 73,20 74,18 C74,16 76,16 78,16 L96,16 Z" fill="#0f172a" />
+      </svg>
+    </a>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="" aria-label="Buscar produtos">
+      <button type="button" id="searchBtn" aria-label="Pesquisar">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111827" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="nav-icons">
+      <a href="../perfil/perfil.html" class="icon-btn" title="Meu Perfil" aria-label="Perfil">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"></path>
+        </svg>
+      </a>
+      <button type="button" class="icon-btn" title="Favoritos" aria-label="Favoritos">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+        </svg>
+      </button>
+      <a href="carrinho.html" class="icon-btn active" title="Carrinho" aria-label="Carrinho">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+          <circle cx="9.5" cy="19.5" r="1.4" fill="#111827"></circle>
+          <circle cx="17.5" cy="19.5" r="1.4" fill="#111827"></circle>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1 style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;">Carrinho de Compras</h1>
+
+    <!-- Barra de Etapas -->
+    <div class="stepper" role="navigation" aria-label="Etapas da compra">
+      <div class="step active">
+        <span class="step-badge">1</span>
+        <span>Carrinho</span>
+      </div>
+      <a href="../identificacao/identificacao.html" class="step" style="text-decoration: none;">
+        <span class="step-badge">2</span>
+        <span>Identificação</span>
+      </a>
+      <div class="step">
+        <span class="step-badge">3</span>
+        <span>Pagamento</span>
+      </div>
+    </div>
+
+    <!-- Tabela de Produtos -->
+    <div class="cart-section">
+      <div class="cart-header">
+        <span class="col-product">Produtos</span>
+        <span class="col-qty">Quantidade</span>
+        <span class="col-total">Valor Total</span>
+      </div>
+
+      <div id="cartItemsContainer">
+        <article class="cart-item" id="cartItem" data-price-card="109.90" data-price-pix="102.90">
+          <div class="product-info">
+            <div class="product-thumb">
+              <img src="../img/chinelo1.jpg%201.png" alt="Chinelo Adilette Shower" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+              <div class="thumb-fallback" style="display: none;">Chinelo</div>
+            </div>
+            <div class="product-details">
+              <h2>Chinelo Adilette Shower</h2>
+              <p>Quantidade: <span id="detailQty">1</span></p>
+              <p>Cor: Preto</p>
+              <p>Tamanho: 35</p>
+              <p>Estilo: DV5456-105</p>
+            </div>
+          </div>
+
+          <div class="qty-controls">
+            <button type="button" class="qty-btn" id="btnDecrease" aria-label="Diminuir quantidade">-</button>
+            <span class="qty-value" id="qtyValue">1</span>
+            <button type="button" class="qty-btn" id="btnIncrease" aria-label="Aumentar quantidade">+</button>
+          </div>
+
+          <div class="price-column">
+            <strong class="pix-price" id="itemPixTotal">R$ 102,90 no Pix</strong>
+            <span class="card-price" id="itemCardTotal">R$ 109,90 no Cartão</span>
+            <span class="giftback-text">Ganhe 10% de Giftback</span>
+          </div>
+
+          <button type="button" class="remove-btn" id="btnRemoveItem" title="Remover produto" aria-label="Remover produto">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="3 6 5 6 21 6"></polyline>
+              <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+              <path d="M10 11v6"></path>
+              <path d="M14 11v6"></path>
+              <path d="M9 6V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2"></path>
+            </svg>
+          </button>
+        </article>
+      </div>
+
+      <div class="empty-cart" id="emptyCartMessage" hidden>
+        <p>Seu carrinho está vazio.</p>
+        <a href="../home/home.html" class="btn-back-store">Voltar para a loja</a>
+      </div>
+    </div>
+
+    <hr class="section-divider">
+
+    <!-- Prazo de Entrega e Cupom -->
+    <div class="shipping-coupon-section">
+      <div class="box-column">
+        <h3>Prazo de Entrega</h3>
+        <div class="pill-input-group">
+          <input type="text" id="cepInput" placeholder="00000-000" maxlength="9" aria-label="Digite seu CEP">
+          <button type="button" class="pill-btn" id="btnCalcCep">Calcular</button>
+        </div>
+        <p class="feedback-msg" id="cepResult" hidden></p>
+        <div class="helper-links">
+          <a href="#" id="linkFrete">Política de Frete e Entregas</a>
+          <a href="https://buscacepinter.correios.com.br/app/endereco/index.php" target="_blank" rel="noopener noreferrer">Não sei meu cep?</a>
+        </div>
+      </div>
+
+      <div class="box-column">
+        <h3>Cupom de Desconto</h3>
+        <div class="pill-input-group">
+          <input type="text" id="couponInput" placeholder="Digite seu cupom" aria-label="Digite seu cupom">
+          <button type="button" class="pill-btn" id="btnApplyCoupon">Aplicar</button>
+        </div>
+        <p class="feedback-msg" id="couponResult" hidden></p>
+        <div class="voucher-note">
+          <strong>Tem um vale troca ou cartão presente?</strong>
+          <span>Você poderá usa-los na etapa de pagamento</span>
+        </div>
+      </div>
+    </div>
+
+    <hr class="section-divider">
+
+    <!-- Resumo e Total -->
+    <div class="summary-section">
+      <div class="summary-details">
+        <h3>Resumo</h3>
+        <div class="summary-row">
+          <span>Valor dos produtos :</span>
+          <span id="summaryProducts">109,90</span>
+        </div>
+        <div class="summary-row green">
+          <span>Descontos:</span>
+          <span id="summaryDiscounts">0,00</span>
+        </div>
+        <div class="summary-row green">
+          <span>Descontos no Pix</span>
+          <span id="summaryPixDiscount">7,00</span>
+        </div>
+        <div class="summary-row" id="shippingSummaryRow" hidden>
+          <span>Frete:</span>
+          <span id="summaryShipping">0,00</span>
+        </div>
+      </div>
+
+      <div class="total-column">
+        <h3>Total da Compra</h3>
+        <strong class="total-pix" id="finalPixTotal">R$ 102,90 no Pix</strong>
+        <span class="total-card" id="finalCardTotal">R$ 109,90 no Cartão</span>
+      </div>
+
+      <div class="checkout-action">
+        <button type="button" class="btn-continue" id="btnContinue">Continuar</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
