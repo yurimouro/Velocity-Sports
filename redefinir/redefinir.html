@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Redefinir Senha - Velocity Sports</title>
+
+    <!-- CONEXÃO COM CSS -->
+    <link rel="stylesheet" href="redefinir.css">
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CONEXÃO COM JAVASCRIPT -->
+    <script src="redefinir.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <a href="../index.html" class="logo-header">
+
+            <img src="../img/image%202.png" alt="Logo Velocity Sports">
+
+            <span class="nome-marca">
+                VELOCITY<br>SPORTS
+            </span>
+
+        </a>
+
+        <a href="#" class="ajuda">
+            <span>ⓘ</span>
+            precisa de ajuda?
+        </a>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <section class="senha-card">
+
+            <h1>REDEFINIR SENHA:</h1>
+
+            <p class="confirmado">
+                <span>•</span>
+                Código confirmado ✓
+            </p>
+
+            <!-- FORMULÁRIO -->
+            <form id="formSenha">
+
+                <div class="campo">
+
+                    <label for="novaSenha">Senha nova:</label>
+
+                    <input
+                        type="password"
+                        id="novaSenha"
+                        placeholder="Digite sua nova senha..."
+                        required
+                    >
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="confirmarSenha">Confirme sua nova senha:</label>
+
+                    <input
+                        type="password"
+                        id="confirmarSenha"
+                        placeholder="Digite novamente..."
+                        required
+                    >
+
+                </div>
+
+                <button type="submit" class="botao-login">
+                    FAZER LOGIN <span>→</span>
+                </button>
+
+                <p id="mensagem" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer></footer>
+
+</body>
+</html>

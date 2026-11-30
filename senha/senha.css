@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+    color: #0f172a;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #ffffff;
+    padding: 18px 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+}
+
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: #0f172a;
+}
+
+.logo-header img {
+    height: 44px;
+    width: auto;
+}
+
+.nome-marca {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    line-height: 0.95;
+    letter-spacing: 1px;
+    color: #0f172a;
+}
+
+.ajuda {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.ajuda:hover {
+    color: #1d4ed8;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.confirmacao {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 440px;
+    padding: 40px 36px;
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    text-align: center;
+}
+
+.confirmacao h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    letter-spacing: 1.5px;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.aviso {
+    font-size: 14px;
+    color: #475569;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+.aviso .ponto {
+    color: #2563eb;
+    font-weight: 700;
+    margin-right: 4px;
+}
+
+#formCodigo label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.campos-codigo {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 26px;
+}
+
+.codigo {
+    width: 52px;
+    height: 58px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    background-color: #f8fafc;
+    transition: all 0.2s ease;
+}
+
+.codigo:focus {
+    outline: none;
+    border-color: #2563eb;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.botao-confirmar {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, #2563eb 0%, #1d4ed8 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.15s ease, box-shadow 0.2s ease;
+}
+
+.botao-confirmar:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(37, 99, 235, 0.3);
+}
+
+#mensagem {
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 18px;
+}
+
+.voltar {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #64748b;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.voltar:hover {
+    color: #0f172a;
+    text-decoration: underline;
+}
+
+footer {
+    height: 24px;
+}

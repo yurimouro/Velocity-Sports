@@ -1,0 +1,248 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: 'Montserrat', sans-serif;
+    background-color: #FFFFFF;
+}
+
+/* CABEÇALHO */
+header {
+    width: 100%;
+    height: 120px;
+    background-color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+}
+
+/* LOGO */
+.logo-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
+
+.logo-header img {
+    width: 85px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.nome-marca {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 0.85;
+    color: #000000;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+/* AJUDA */
+.ajuda {
+    color: #999999;
+    font-size: 20px;
+    font-weight: 400;
+    text-decoration: underline;
+}
+
+.ajuda span {
+    color: #111111;
+    font-size: 18px;
+    margin-right: 4px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 100%;
+    min-height: 580px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+
+    background: linear-gradient(
+        110deg,
+        #F2F2F4,
+        #FFFFFF,
+        #F2F2F4
+    );
+}
+
+/* CARTÃO BRANCO */
+.senha-card {
+    width: 395px;
+    min-height: 503px;
+
+    background-color: #FFFFFF;
+    border-radius: 12px;
+
+    padding: 35px 30px;
+
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.10);
+}
+
+/* TÍTULO */
+.senha-card h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #111111;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* CÓDIGO CONFIRMADO */
+.confirmado {
+    font-size: 20px;
+    color: #00BD28;
+    margin-bottom: 28px;
+}
+
+.confirmado span {
+    margin-right: 8px;
+}
+
+/* FORMULÁRIO */
+#formSenha {
+    display: flex;
+    flex-direction: column;
+}
+
+/* CAMPOS */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.campo label {
+    font-size: 17px;
+    color: #111111;
+    margin-bottom: 6px;
+}
+
+.campo input {
+    width: 100%;
+    max-width: 253px;
+    height: 35px;
+
+    border: 1px solid #AAAAAA;
+    border-radius: 6px;
+
+    background-color: #FFFFFF;
+    padding: 5px 9px;
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    outline: none;
+}
+
+.campo input:focus {
+    border: 1px solid #168BD2;
+}
+
+/* BOTÃO FAZER LOGIN */
+.botao-login {
+    width: 185px;
+    height: 40px;
+
+    margin: 37px auto 0;
+
+    background-color: #BDE4F1;
+    border: none;
+    border-radius: 7px;
+
+    color: #333333;
+
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 23px;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.botao-login:hover {
+    background-color: #A8D9EA;
+}
+
+.botao-login span {
+    margin-left: 10px;
+    font-size: 25px;
+    color: #111111;
+}
+
+/* MENSAGEM */
+#mensagem {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+/* RODAPÉ */
+footer {
+    width: 100%;
+    height: 60px;
+    background-color: #FFFFFF;
+}
+
+/* RESPONSIVIDADE */
+@media screen and (max-width: 600px) {
+
+    header {
+        height: 95px;
+        padding: 0 15px;
+    }
+
+    .logo-header {
+        gap: 5px;
+    }
+
+    .logo-header img {
+        width: 60px;
+        height: 50px;
+    }
+
+    .nome-marca {
+        font-size: 20px;
+    }
+
+    .ajuda {
+        font-size: 12px;
+    }
+
+    main {
+        min-height: 580px;
+        padding: 25px 15px;
+    }
+
+    .senha-card {
+        width: 100%;
+        max-width: 395px;
+        min-height: 480px;
+        padding: 30px 22px;
+    }
+
+    .senha-card h1 {
+        font-size: 27px;
+    }
+
+    .confirmado {
+        font-size: 17px;
+    }
+
+    .campo input {
+        width: 100%;
+        max-width: 253px;
+    }
+}

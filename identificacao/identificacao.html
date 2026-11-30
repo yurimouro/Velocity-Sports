@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velocity Sports - Identificação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="identificacao.css">
+  <script src="identificacao.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <a href="../home/home.html" class="logo" aria-label="Velocity Sports Home">
+      <svg viewBox="0 0 110 46" class="vs-logo">
+        <defs>
+          <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#60a5fa" />
+            <stop offset="100%" stop-color="#1d4ed8" />
+          </linearGradient>
+        </defs>
+        <polygon points="8,11 28,11 26,15 6,15" fill="#93c5fd" />
+        <polygon points="4,19 25,19 23,23 2,23" fill="#3b82f6" />
+        <polygon points="10,27 23,27 21,31 8,31" fill="#1d4ed8" />
+        <polygon points="24,8 37,8 44,29 58,8 70,8 49,39 36,39" fill="url(#blueGrad)" />
+        <path d="M98,10 L74,10 C68,10 64,14 63,19 C62,24 65,27 71,27 L86,27 C88,27 89,28 88,30 C88,32 86,33 84,33 L62,33 L60,39 L86,39 C93,39 98,35 99,29 C100,24 97,21 91,21 L76,21 C74,21 73,20 74,18 C74,16 76,16 78,16 L96,16 Z" fill="#0f172a" />
+      </svg>
+    </a>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="" aria-label="Buscar produtos">
+      <button type="button" id="searchBtn" aria-label="Pesquisar">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111827" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="nav-icons">
+      <a href="../perfil/perfil.html" class="icon-btn" title="Meu Perfil" aria-label="Perfil">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"></path>
+        </svg>
+      </a>
+      <button type="button" class="icon-btn" title="Favoritos" aria-label="Favoritos">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+        </svg>
+      </button>
+      <a href="../carrinho/carrinho.html" class="icon-btn" title="Carrinho" aria-label="Carrinho">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+          <circle cx="9.5" cy="19.5" r="1.4" fill="#111827"></circle>
+          <circle cx="17.5" cy="19.5" r="1.4" fill="#111827"></circle>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Barra de Etapas -->
+    <div class="stepper" role="navigation" aria-label="Etapas da compra">
+      <a href="../carrinho/carrinho.html" class="step step-prev">
+        <span class="step-badge">1</span>
+        <span>Carrinho</span>
+      </a>
+      <div class="step active">
+        <span class="step-badge">2</span>
+        <span>Identificação</span>
+      </div>
+      <a href="../pagamento/pagamento.html" class="step step-next">
+        <span class="step-badge">3</span>
+        <span>Pagamento</span>
+      </a>
+    </div>
+
+    <form id="identificationForm" novalidate>
+      <!-- Seção 1: Identificação -->
+      <section class="form-section">
+        <h1 class="section-title">Identificação</h1>
+        <p class="section-subtitle">Infome seus dados para emissão de Nota Fiscal e acompanhamento</p>
+
+        <div class="form-group full-width">
+          <label for="fullName">Nome completo</label>
+          <input type="text" id="fullName" placeholder="Ex: Maria Luiza Rolim" required>
+        </div>
+
+        <div class="form-row two-cols">
+          <div class="form-group">
+            <label for="cpf">CPF</label>
+            <input type="text" id="cpf" placeholder="000.000.000.-00" maxlength="14" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Número de Telefone</label>
+            <input type="text" id="phone" placeholder="(00) 00000-0000" maxlength="15" required>
+          </div>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="Ex:maria@gmail.com.br" required>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Seção 2: Endereço de Entrega -->
+      <section class="form-section">
+        <h2 class="section-title">Endereço de Entrega</h2>
+        <p class="section-subtitle">Digite seu cep e preencha os dados</p>
+
+        <div class="form-row cep-type-row">
+          <div class="form-group">
+            <label for="cep">CEP</label>
+            <input type="text" id="cep" placeholder="00000-000" maxlength="9" required>
+          </div>
+          <div class="form-group">
+            <span class="field-label-text">Tipo de Endereço</span>
+            <div class="address-type-group">
+              <button type="button" class="type-btn" data-type="Casa">Casa</button>
+              <button type="button" class="type-btn" data-type="Trabalho">Trabalho</button>
+            </div>
+            <input type="hidden" id="addressType" value="">
+          </div>
+        </div>
+
+        <div class="form-row street-num-row">
+          <div class="form-group">
+            <label for="street">Rua / Avenida</label>
+            <input type="text" id="street" placeholder="Ex: Avenida Paulista" required>
+          </div>
+          <div class="form-group">
+            <label for="number">Número</label>
+            <input type="text" id="number" placeholder="Ex: 184" required>
+          </div>
+        </div>
+
+        <div class="form-row two-cols-equal">
+          <div class="form-group">
+            <label for="complement">Complemento</label>
+            <input type="text" id="complement" placeholder="Ex: Casa / Apartamento">
+          </div>
+          <div class="form-group">
+            <label for="neighborhood">Bairro</label>
+            <input type="text" id="neighborhood" placeholder="Ex: Bela Vista" required>
+          </div>
+        </div>
+
+        <div class="form-row city-uf-row">
+          <div class="form-group">
+            <label for="city">Cidade</label>
+            <input type="text" id="city" placeholder="Ex: São Paulo" required>
+          </div>
+          <div class="form-group">
+            <label for="uf">UF</label>
+            <select id="uf" required>
+              <option value="" disabled selected>Selecione</option>
+              <option value="AC">AC</option>
+              <option value="AL">AL</option>
+              <option value="AP">AP</option>
+              <option value="AM">AM</option>
+              <option value="BA">BA</option>
+              <option value="CE">CE</option>
+              <option value="DF">DF</option>
+              <option value="ES">ES</option>
+              <option value="GO">GO</option>
+              <option value="MA">MA</option>
+              <option value="MT">MT</option>
+              <option value="MS">MS</option>
+              <option value="MG">MG</option>
+              <option value="PA">PA</option>
+              <option value="PB">PB</option>
+              <option value="PR">PR</option>
+              <option value="PE">PE</option>
+              <option value="PI">PI</option>
+              <option value="RJ">RJ</option>
+              <option value="RN">RN</option>
+              <option value="RS">RS</option>
+              <option value="RO">RO</option>
+              <option value="RR">RR</option>
+              <option value="SC">SC</option>
+              <option value="SP">SP</option>
+              <option value="SE">SE</option>
+              <option value="TO">TO</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Seção 3: Método de Entrega -->
+      <section class="form-section">
+        <h2 class="section-title delivery-heading">Método de Entrega</h2>
+
+        <div class="delivery-options">
+          <label class="delivery-card selected" id="cardPadrao">
+            <span class="delivery-left">
+              <input type="radio" name="deliveryMethod" value="padrao" data-price="0" data-label="Frete Padrão" checked>
+              <span class="custom-radio"></span>
+              <span class="delivery-texts">
+                <strong>Entrega Padrão</strong>
+                <span>Receba em até 5 dias úteis após a aprovação</span>
+              </span>
+            </span>
+            <span class="delivery-price free">Grátis</span>
+          </label>
+
+          <label class="delivery-card" id="cardSedex">
+            <span class="delivery-left">
+              <input type="radio" name="deliveryMethod" value="sedex" data-price="24.90" data-label="Entrega Expressa (SEDEX)">
+              <span class="custom-radio"></span>
+              <span class="delivery-texts">
+                <strong>Entrega Expressa (SEDEX)</strong>
+                <span>Receba em até 2 dias úteis após a aprovação</span>
+              </span>
+            </span>
+            <span class="delivery-price">R$ 24,90</span>
+          </label>
+        </div>
+      </section>
+
+      <hr class="divider">
+
+      <!-- Seção 4: Resumo do Pedido -->
+      <section class="order-summary-section">
+        <h2 class="summary-title">Resumo do Pedido</h2>
+
+        <div class="summary-content">
+          <div class="summary-product">
+            <div class="product-thumb">
+              <img src="../img/chinelo1.jpg%201.png" alt="Chinelo Adilette Shower" onerror="this.style.display='none';">
+            </div>
+            <span class="product-name">Chinelo Adilette Shower</span>
+          </div>
+
+          <div class="summary-totals">
+            <span class="total-header">Valor Total</span>
+            <strong class="pix-value" id="summaryPix">R$ 102,90 no Pix</strong>
+            <span class="card-value" id="summaryCard">R$ 109,90 no Cartão</span>
+            <div class="subtotal-line">
+              <span>Sub Total</span>
+              <span id="summarySubtotal">109,90</span>
+            </div>
+            <span class="shipping-label" id="summaryShippingLabel">Frete Padrão</span>
+          </div>
+        </div>
+
+        <div class="submit-wrapper">
+          <button type="button" class="btn-payment" onclick="window.location.href='../pagamento/pagamento.html'">Ir para pagamento</button>
+        </div>
+      </section>
+    </form>
+  </main>
+</body>
+</html>
