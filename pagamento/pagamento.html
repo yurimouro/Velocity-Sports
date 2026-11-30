@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velocity Sports - Pagamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="pagamento.css">
+  <script src="pagamento.js" defer></script>
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <a href="../home/home.html" class="logo" aria-label="Velocity Sports Home">
+      <svg viewBox="0 0 110 46" class="vs-logo">
+        <defs>
+          <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#60a5fa" />
+            <stop offset="100%" stop-color="#1d4ed8" />
+          </linearGradient>
+        </defs>
+        <polygon points="8,11 28,11 26,15 6,15" fill="#93c5fd" />
+        <polygon points="4,19 25,19 23,23 2,23" fill="#3b82f6" />
+        <polygon points="10,27 23,27 21,31 8,31" fill="#1d4ed8" />
+        <polygon points="24,8 37,8 44,29 58,8 70,8 49,39 36,39" fill="url(#blueGrad)" />
+        <path d="M98,10 L74,10 C68,10 64,14 63,19 C62,24 65,27 71,27 L86,27 C88,27 89,28 88,30 C88,32 86,33 84,33 L62,33 L60,39 L86,39 C93,39 98,35 99,29 C100,24 97,21 91,21 L76,21 C74,21 73,20 74,18 C74,16 76,16 78,16 L96,16 Z" fill="#0f172a" />
+      </svg>
+    </a>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="" aria-label="Buscar produtos">
+      <button type="button" id="searchBtn" aria-label="Pesquisar">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#111827" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="nav-icons">
+      <a href="../perfil/perfil.html" class="icon-btn" title="Meu Perfil" aria-label="Perfil">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"></circle>
+          <path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"></path>
+        </svg>
+      </a>
+      <button type="button" class="icon-btn" title="Favoritos" aria-label="Favoritos">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20.5s-7.5-4.7-9.2-9.2C1.5 7.9 3.8 4.5 7.3 4.5c2 0 3.7 1 4.7 2.6 1-1.6 2.7-2.6 4.7-2.6 3.5 0 5.8 3.4 4.5 6.8-1.7 4.5-9.2 9.2-9.2 9.2z"></path>
+        </svg>
+      </button>
+      <a href="../carrinho/carrinho.html" class="icon-btn" title="Carrinho" aria-label="Carrinho">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M2 4h3l2.2 10.5a1.5 1.5 0 0 0 1.5 1.2h8.8a1.5 1.5 0 0 0 1.4-1.1L21 7H6"></path>
+          <circle cx="9.5" cy="19.5" r="1.4" fill="#111827"></circle>
+          <circle cx="17.5" cy="19.5" r="1.4" fill="#111827"></circle>
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Barra de Etapas -->
+    <div class="stepper" role="navigation" aria-label="Etapas da compra">
+      <a href="../carrinho/carrinho.html" class="step step-prev">
+        <span class="step-badge">1</span>
+        <span>Carrinho</span>
+      </a>
+      <a href="../identificacao/identificacao.html" class="step step-mid">
+        <span class="step-badge">2</span>
+        <span>Identificação</span>
+      </a>
+      <div class="step active">
+        <span class="step-badge">3</span>
+        <span>Pagamento</span>
+      </div>
+    </div>
+
+    <!-- Título -->
+    <header class="page-header">
+      <h1>Pagamentos</h1>
+      <p>Escolha a forma de pagamento e finalize sua compra.</p>
+    </header>
+
+    <!-- Layout Principal (Esquerda: Formas e Dados | Direita: Resumo) -->
+    <div class="payment-grid">
+      <div class="left-column">
+        <!-- Card Formas de Pagamento -->
+        <section class="card">
+          <div class="card-title">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+              <line x1="2" y1="10" x2="22" y2="10"></line>
+              <line x1="6" y1="15" x2="10" y2="15"></line>
+            </svg>
+            <h2>Formas de Pagamentos</h2>
+          </div>
+
+          <div class="methods-grid">
+            <!-- Cartão de Crédito -->
+            <button type="button" class="method-box active" data-method="cartao">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+                <line x1="2" y1="10" x2="22" y2="10"></line>
+                <line x1="6" y1="15" x2="9" y2="15"></line>
+              </svg>
+              <span>Cartão<br>de Crédito</span>
+              <span class="radio-circle"></span>
+            </button>
+
+            <!-- Pix -->
+            <button type="button" class="method-box" data-method="pix">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l6.5 6.5a2.1 2.1 0 0 1 0 3L12 19l-6.5-6.5a2.1 2.1 0 0 1 0-3L12 3z"></path>
+                <path d="M8.5 9.5l3.5 3.5 3.5-3.5"></path>
+                <path d="M8.5 14.5l3.5-3.5 3.5 3.5"></path>
+              </svg>
+              <span>Pix</span>
+              <span class="radio-circle"></span>
+            </button>
+
+            <!-- Boleto Bancário -->
+            <button type="button" class="method-box" data-method="boleto">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round">
+                <line x1="4" y1="5" x2="4" y2="19"></line>
+                <line x1="8" y1="5" x2="8" y2="19"></line>
+                <line x1="11" y1="5" x2="11" y2="19"></line>
+                <line x1="15" y1="5" x2="15" y2="19"></line>
+                <line x1="18" y1="5" x2="18" y2="19"></line>
+                <line x1="21" y1="5" x2="21" y2="19"></line>
+              </svg>
+              <span>Boleto<br>Bancário</span>
+              <span class="radio-circle"></span>
+            </button>
+
+            <!-- Carteira Digital -->
+            <button type="button" class="method-box" data-method="carteira">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5"></path>
+                <circle cx="17" cy="13" r="1" fill="#111827"></circle>
+              </svg>
+              <span>Carteira Digital</span>
+              <span class="radio-circle"></span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Área 1: Dados do Cartão -->
+        <section class="card" id="panelCartao">
+          <div class="card-title">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+              <line x1="2" y1="10" x2="22" y2="10"></line>
+              <line x1="6" y1="15" x2="10" y2="15"></line>
+            </svg>
+            <h2>Dados do Cartão</h2>
+          </div>
+
+          <div class="form-group">
+            <label for="cardNumber">Número do Cartão</label>
+            <div class="input-with-brands">
+              <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" maxlength="19">
+              <div class="brand-badges" aria-hidden="true">
+                <span class="mc-circles">
+                  <i class="mc-red"></i>
+                  <i class="mc-orange"></i>
+                </span>
+                <span class="visa-text">VISA</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card-bottom-row">
+            <div class="form-group">
+              <label for="cardName">Nome no Cartão</label>
+              <input type="text" id="cardName" placeholder="Como está no cartão">
+            </div>
+
+            <div class="form-group">
+              <label for="cardExpiry">Validade</label>
+              <div class="input-with-icon">
+                <input type="text" id="cardExpiry" placeholder="MM/AA" maxlength="5">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#374151" stroke-width="1.8">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="cardCvv">CVV</label>
+              <div class="input-with-icon">
+                <input type="text" id="cardCvv" placeholder="123" maxlength="4">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#374151" stroke-width="1.8">
+                  <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <label class="checkbox-row">
+            <input type="checkbox" id="saveCard" checked>
+            <span>Salvar meus dados para futuras compras</span>
+          </label>
+        </section>
+
+        <!-- Área 2: QR Code Falso do Pix -->
+        <section class="card" id="panelPix" hidden>
+          <div class="card-title">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l6.5 6.5a2.1 2.1 0 0 1 0 3L12 19l-6.5-6.5a2.1 2.1 0 0 1 0-3L12 3z"></path>
+            </svg>
+            <h2>Pagamento via Pix</h2>
+          </div>
+
+          <div class="pix-box">
+            <p class="pix-instruction">Escaneie o QR Code abaixo ou copie o código Pix ilustrativo:</p>
+            <div id="fakeQrContainer" class="qr-wrapper" role="img" aria-label="QR Code ilustrativo"></div>
+            <span class="pix-demo-tag">QR Code meramente ilustrativo — não realiza cobrança</span>
+            <div class="pix-copy-group">
+              <input type="text" id="fakePixCode" readonly value="00020126330014BR.GOV.BCB.PIX0111VELOCITYDEMO5204000053039865802BR5915VELOCITYSPORTS6008SAOPAULO62070503***6304DEMO">
+              <button type="button" id="btnCopyPix" class="btn-copy">Copiar código</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Área 3: Boleto Bancário -->
+        <section class="card" id="panelBoleto" hidden>
+          <div class="card-title">
+            <h2>Boleto Bancário</h2>
+          </div>
+          <p class="alt-method-text">O boleto será gerado após clicar em <strong>Finalizar Pagamento</strong>, com vencimento em 2 dias úteis.</p>
+        </section>
+
+        <!-- Área 4: Carteira Digital -->
+        <section class="card" id="panelCarteira" hidden>
+          <div class="card-title">
+            <h2>Carteira Digital</h2>
+          </div>
+          <p class="alt-method-text">Selecione para continuar com sua carteira digital cadastrada ao finalizar o pedido.</p>
+        </section>
+
+        <!-- Botão Finalizar -> Conecta para finalizado.html -->
+        <button type="button" class="btn-finish" id="btnFinishPayment" onclick="window.location.href='../finalizado/finalizado.html'">
+          <span>Finalizar Pagamento</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </button>
+
+        <a href="../carrinho/carrinho.html" class="back-link">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="#111827" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          <span>Voltar para o carrinho</span>
+        </a>
+      </div>
+
+      <!-- Coluna Direita: Resumo do Pedido -->
+      <aside class="right-column">
+        <div class="card summary-card">
+          <div class="card-title">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#111827" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <h2>Resumo do Pedido</h2>
+          </div>
+
+          <div class="summary-product">
+            <div class="product-thumb">
+              <img src="../img/chinelo1.jpg%201.png" alt="Chinelo Adillete Shower" onerror="this.style.display='none';">
+            </div>
+            <div class="product-meta">
+              <strong>Chinelo Adillete Shower</strong>
+              <span>Preto • 41</span>
+              <div class="qty-price-line">
+                <span>Qtd: 1</span>
+                <strong id="itemPriceSummary">R$ 109,90</strong>
+              </div>
+            </div>
+          </div>
+
+          <hr class="summary-divider">
+
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <strong id="subtotalSummary">R$ 109,90</strong>
+          </div>
+
+          <div class="summary-line">
+            <span>Frete</span>
+            <span class="free-shipping">Grátis</span>
+          </div>
+
+          <hr class="summary-divider">
+
+          <div class="total-line">
+            <span>Total</span>
+            <strong id="totalSummary">R$ 109,90</strong>
+          </div>
+
+          <div class="security-banner">
+            <svg viewBox="0 0 24 24" width="24" height="24" fill="#1d4ed8">
+              <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3zm-1.06 13.54L7.4 12l1.41-1.41 2.12 2.12 4.24-4.24 1.41 1.41-5.64 5.66z" />
+            </svg>
+            <div class="security-texts">
+              <strong>Compra 100% segura</strong>
+              <span>Seus dados estão protegidos</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
